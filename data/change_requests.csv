@@ -1,0 +1,61 @@
+change_id,title,team,owner,change_type,risk,requested_date,approved_date,planned_date,implemented_date,status,outcome,caused_incident
+CHG-1001,Upgrade Core ERP System to Latest Version,Network,J. Mendez,Normal,Low,2026-10-06,2026-10-10,2026-10-15,2026-10-15,Implemented,Failed,Yes
+CHG-1002,Implement Multi-Factor Authentication for All Users,Security,T. Lindqvist,Normal,Low,2026-09-12,2026-09-16,2026-09-21,2026-09-21,Rolled Back,Rolled Back,Yes
+CHG-1003,Apply Critical Security Patch to Web Server,Applications,J. Mendez,Standard,Medium,2026-09-01,2026-09-04,2026-09-17,2026-09-17,Implemented,Successful,No
+CHG-1004,Migrate Customer Data to New CRM Platform,Data & Analytics,J. Mendez,Standard,Low,2026-10-15,2026-10-25,2026-10-31,2026-10-31,Implemented,Successful,No
+CHG-1005,Onboard New Vendor for Cloud Hosting Services,Security,R. Brooks,Normal,High,2026-11-19,2026-12-04,2026-12-11,2026-12-11,Implemented,Successful,No
+CHG-1006,Update Firewall Rules to Block Unauthorized Access,Applications,L. Nguyen,Emergency,Medium,2026-10-19,2026-10-19,2026-10-25,2026-10-25,Implemented,Successful,No
+CHG-1007,Roll Out New Password Policy with Complexity Requirements,Data & Analytics,T. Lindqvist,Normal,Medium,2026-11-27,2026-11-29,2026-12-10,2026-12-10,Implemented,Successful,No
+CHG-1008,Enhance User Access Controls for Financial Systems,Security,A. Carter,Normal,High,2026-11-28,2026-12-07,2026-12-12,2026-12-12,Implemented,Successful,No
+CHG-1009,Replace Legacy Database with Modern Cloud Solution,Network,K. Adeyemi,Normal,Low,2026-09-09,2026-09-13,2026-09-24,2026-09-27,Implemented,Successful,No
+CHG-1010,Introduce Quarterly System Health Check Procedures,Applications,L. Nguyen,Standard,Low,2026-11-11,2026-11-20,2026-11-26,2026-11-26,Implemented,Successful,No
+CHG-1011,Modify User Permissions for HR Application Access,Service Desk,J. Mendez,Emergency,High,2026-09-07,2026-09-07,2026-09-10,2026-09-10,Implemented,Successful,No
+CHG-1012,Upgrade Email Server to Support Modern Encryption Standards,Service Desk,R. Brooks,Normal,Medium,2026-10-30,2026-11-08,2026-11-14,2026-11-15,Implemented,Successful,No
+CHG-1013,Migrate Legacy Application to New Development Environment,Applications,S. Patel,Normal,Low,2026-10-08,2026-10-15,2026-10-19,2026-10-19,Implemented,Successful,No
+CHG-1014,Update Backup Schedule for Critical Business Systems,Security,A. Carter,Normal,Low,2026-11-20,2026-11-25,2026-12-07,2026-12-07,Implemented,Successful,No
+CHG-1015,Implement Role-Based Access Control Across Departments,Service Desk,J. Mendez,Normal,Medium,2026-09-15,2026-09-21,2026-10-05,2026-10-05,Rolled Back,Rolled Back,Yes
+CHG-1016,Schedule Patch Management Window for All Servers,Security,R. Brooks,Standard,Medium,2026-09-09,2026-09-18,2026-10-02,2026-10-02,Implemented,Successful,No
+CHG-1017,Enhance Data Encryption for Sensitive Customer Information,Network,M. Osei,Normal,Medium,2026-09-28,2026-10-07,2026-10-21,2026-10-21,Implemented,Successful,No
+CHG-1018,Integrate New Analytics Tool with Existing BI Platform,Service Desk,L. Nguyen,Normal,Medium,2026-09-16,2026-09-20,2026-09-25,2026-09-25,Rolled Back,Rolled Back,Yes
+CHG-1019,Revise Remote Access Policy for Secure Connectivity,Applications,J. Mendez,Normal,Low,2026-11-30,2026-12-01,2026-12-06,2026-12-06,Rolled Back,Rolled Back,Yes
+CHG-1020,Replace Outdated Reporting Tool with Modern Dashboard Solution,Data & Analytics,L. Nguyen,Normal,Low,2026-11-02,2026-11-06,2026-11-16,2026-11-16,Implemented,Successful,No
+CHG-1021,Update IT Service Desk Ticketing System for Better Support,Network,A. Carter,Normal,High,2026-09-25,2026-09-27,2026-09-30,2026-09-30,Implemented,Successful,No
+CHG-1022,Migrate File Server to Cloud-Based Storage Solution,Security,L. Nguyen,Normal,High,2026-09-13,2026-09-14,2026-09-22,2026-09-22,Implemented,Successful,No
+CHG-1023,Adjust User Access for Temporary Project Team Members,Service Desk,J. Mendez,Normal,Low,2026-09-24,2026-09-29,2026-10-08,2026-10-08,Implemented,Successful,No
+CHG-1024,Implement Regular System Performance Monitoring,Data & Analytics,A. Carter,Standard,High,2026-09-02,2026-09-04,2026-09-18,2026-09-20,Implemented,Successful,No
+CHG-1025,Update Software Licensing Agreement with Vendor,Network,K. Adeyemi,Standard,Low,2026-10-20,2026-10-25,2026-11-08,2026-11-08,Implemented,Successful,No
+CHG-1026,Enhance Network Segmentation for Better Security,Service Desk,K. Adeyemi,Standard,Low,2026-09-08,2026-09-18,2026-10-01,2026-10-01,Implemented,Successful,No
+CHG-1027,Schedule Data Archiving Process for Historical Records,Network,L. Nguyen,Normal,High,2026-09-21,2026-09-22,2026-10-02,2026-10-02,Implemented,Successful,No
+CHG-1028,Revise IT Incident Response Plan for Compliance Standards,Service Desk,M. Osei,Normal,High,2026-11-12,2026-11-16,2026-11-27,2026-11-27,Implemented,Successful,No
+CHG-1029,Upgrade Legacy Application to Support Modern Browsers,Applications,J. Mendez,Emergency,Medium,2026-10-01,2026-10-01,2026-10-07,2026-10-07,Implemented,Successful,No
+CHG-1030,Implement Automated Patch Deployment for All Systems,Applications,J. Mendez,Standard,Medium,2026-11-12,2026-11-14,2026-11-17,2026-11-17,Implemented,Successful,No
+CHG-1031,Upgrade Core ERP System to Latest Version,Service Desk,A. Carter,Emergency,High,2026-11-09,2026-11-09,2026-11-22,2026-11-22,Implemented,Successful,No
+CHG-1032,Implement Multi-Factor Authentication for All Users,Security,R. Brooks,Normal,Medium,2026-11-24,2026-11-26,2026-11-30,2026-11-30,Implemented,Successful,No
+CHG-1033,Apply Critical Security Patch to Web Server,Infrastructure,J. Mendez,Normal,Low,2026-10-14,2026-10-18,2026-10-30,2026-10-30,Implemented,Successful,No
+CHG-1034,Migrate Customer Data to New CRM Platform,Network,K. Adeyemi,Normal,High,2026-09-06,2026-09-07,2026-09-14,2026-09-14,Implemented,Successful,No
+CHG-1035,Onboard New Vendor for Cloud Hosting Services,Service Desk,S. Patel,Normal,Low,2026-09-02,2026-09-04,2026-09-07,2026-09-09,Implemented,Successful,No
+CHG-1036,Update Firewall Rules to Block Unauthorized Access,Service Desk,T. Lindqvist,Normal,Low,2026-10-17,2026-10-18,2026-10-25,2026-10-25,Implemented,Successful,No
+CHG-1037,Roll Out New Password Policy with Complexity Requirements,Network,M. Osei,Emergency,Medium,2026-10-01,2026-10-01,2026-10-05,2026-10-07,Implemented,Successful,Yes
+CHG-1038,Enhance User Access Controls for Financial Systems,Infrastructure,K. Adeyemi,Normal,Low,2026-11-25,2026-11-29,2026-12-05,2026-12-05,Implemented,Successful,No
+CHG-1039,Replace Legacy Database with Modern Cloud Solution,Data & Analytics,M. Osei,Standard,High,2026-10-29,2026-11-04,2026-11-10,2026-11-12,Implemented,Successful,No
+CHG-1040,Introduce Quarterly System Health Check Procedures,Applications,A. Carter,Normal,Low,2026-10-06,2026-10-12,2026-10-24,2026-10-24,Implemented,Successful,No
+CHG-1041,Modify User Permissions for HR Application Access,Applications,T. Lindqvist,Standard,High,2026-09-23,2026-10-03,2026-10-09,2026-10-09,Implemented,Successful,No
+CHG-1042,Upgrade Email Server to Support Modern Encryption Standards,Service Desk,L. Nguyen,Normal,Medium,2026-10-20,2026-10-30,2026-11-04,2026-11-04,Implemented,Successful,Yes
+CHG-1043,Migrate Legacy Application to New Development Environment,Applications,R. Brooks,Normal,Low,2026-11-25,2026-12-01,2026-12-12,2026-12-12,Implemented,Successful,No
+CHG-1044,Update Backup Schedule for Critical Business Systems,Network,S. Patel,Normal,Low,2026-11-29,2026-12-04,2026-12-14,2026-12-14,Implemented,Successful,No
+CHG-1045,Implement Role-Based Access Control Across Departments,Network,M. Osei,Normal,Low,2026-11-10,2026-11-11,2026-11-17,2026-11-17,Implemented,Successful,No
+CHG-1046,Schedule Patch Management Window for All Servers,Network,J. Mendez,Normal,Low,2026-09-28,2026-10-07,2026-10-16,2026-10-16,Implemented,Successful,No
+CHG-1047,Enhance Data Encryption for Sensitive Customer Information,Security,L. Nguyen,Normal,Medium,2026-11-19,2026-11-25,2026-11-28,2026-11-28,Implemented,Successful,No
+CHG-1048,Integrate New Analytics Tool with Existing BI Platform,Security,T. Lindqvist,Standard,Low,2026-10-31,2026-11-10,2026-11-24,2026-11-24,Implemented,Successful,No
+CHG-1049,Revise Remote Access Policy for Secure Connectivity,Network,K. Adeyemi,Normal,Low,2026-11-23,2026-11-24,2026-12-08,2026-12-09,Implemented,Successful,No
+CHG-1050,Replace Outdated Reporting Tool with Modern Dashboard Solution,Service Desk,M. Osei,Standard,Low,2026-09-16,2026-09-24,2026-09-28,2026-09-28,Implemented,Successful,No
+CHG-1051,Update IT Service Desk Ticketing System for Better Support,Data & Analytics,K. Adeyemi,Emergency,High,2026-11-04,2026-11-04,2026-11-12,2026-11-17,Implemented,Successful,No
+CHG-1052,Migrate File Server to Cloud-Based Storage Solution,Data & Analytics,J. Mendez,Normal,Low,2026-11-21,2026-11-26,2026-12-10,2026-12-10,Implemented,Successful,No
+CHG-1053,Adjust User Access for Temporary Project Team Members,Security,L. Nguyen,Normal,Low,2026-10-13,2026-10-19,2026-10-29,2026-10-29,Implemented,Successful,No
+CHG-1054,Implement Regular System Performance Monitoring,Service Desk,A. Carter,Standard,Low,2026-11-09,2026-11-17,2026-11-25,2026-11-25,Implemented,Successful,No
+CHG-1055,Update Software Licensing Agreement with Vendor,Data & Analytics,L. Nguyen,Emergency,High,2026-09-01,2026-09-01,2026-09-08,2026-09-08,Implemented,Successful,No
+CHG-1056,Enhance Network Segmentation for Better Security,Security,K. Adeyemi,Normal,Low,2026-11-02,2026-11-03,2026-11-11,2026-11-11,Implemented,Successful,No
+CHG-1057,Schedule Data Archiving Process for Historical Records,Network,T. Lindqvist,Emergency,High,2026-10-21,2026-10-21,2026-11-01,2026-11-01,Rolled Back,Rolled Back,Yes
+CHG-1058,Revise IT Incident Response Plan for Compliance Standards,Data & Analytics,R. Brooks,Standard,Medium,2026-09-07,2026-09-12,2026-09-20,2026-09-20,Implemented,Successful,No
+CHG-1059,Upgrade Legacy Application to Support Modern Browsers,Applications,L. Nguyen,Normal,High,2026-10-03,2026-10-17,2026-10-20,2026-10-20,Implemented,Successful,No
+CHG-1060,Implement Automated Patch Deployment for All Systems,Service Desk,S. Patel,Normal,Medium,2026-11-23,2026-11-24,2026-12-08,2026-12-08,Implemented,Successful,No
